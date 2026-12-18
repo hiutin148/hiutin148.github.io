@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyen Tien Hieu - Flutter & Mobile Developer CV</title>
+  <style>
+    :root { --primary: #0f4c5c; --text: #1e293b; --muted: #475569; --border: #cbd5e1; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--text); background: #e2e8f0; line-height: 1.36; font-size: 9.5pt; }
+    .toolbar { position: fixed; top: 16px; right: 16px; z-index: 100; }
+    .btn-print { background: var(--primary); color: #fff; border: none; padding: 10px 16px; border-radius: 8px; font-weight: 600; font-size: 13px; cursor: pointer; box-shadow: 0 4px 12px rgba(15, 76, 92, 0.25); }
+    .btn-print:hover { background: #0b3a47; }
+    .page { width: 210mm; min-height: 297mm; margin: 20px auto; background: #fff; padding: 11mm 14mm; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12); }
+    header { border-bottom: 2px solid var(--primary); padding-bottom: 7px; margin-bottom: 9px; }
+    h1 { font-size: 19.5pt; color: var(--primary); letter-spacing: -0.3px; line-height: 1.1; }
+    .subtitle { font-size: 10.2pt; font-weight: 600; color: var(--muted); margin-top: 2px; }
+    .contact { margin-top: 5px; font-size: 8.7pt; color: var(--muted); display: flex; flex-wrap: wrap; gap: 5px 14px; }
+    .contact a { color: var(--primary); text-decoration: none; font-weight: 500; }
+    section { margin-bottom: 9px; }
+    h2 { font-size: 9.8pt; text-transform: uppercase; letter-spacing: 0.7px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 2px; margin-bottom: 5px; }
+    .summary { font-size: 9.2pt; }
+    .skills-grid { display: grid; grid-template-columns: 145px 1fr; row-gap: 3px; column-gap: 10px; font-size: 8.9pt; }
+    .skill-label { font-weight: 700; }
+    .job { margin-bottom: 7px; }
+    .job:last-child { margin-bottom: 0; }
+    .job-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px; }
+    .job-title { font-weight: 700; font-size: 9.6pt; color: #0f172a; }
+    .job-company { color: var(--primary); font-weight: 600; }
+    .job-date { font-size: 8.6pt; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    .job-sub { font-size: 8.7pt; font-style: italic; color: var(--muted); margin-bottom: 3px; }
+    ul { padding-left: 16px; }
+    li { margin-bottom: 2.5px; font-size: 9pt; }
+    li strong { color: #0f172a; }
+    .edu-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 9.1pt; }
+    @page { size: A4; margin: 0; }
+    @media print {
+      body { background: #fff; }
+      .toolbar { display: none !important; }
+      .page { margin: 0; box-shadow: none; width: 210mm; height: 297mm; padding: 11mm 13mm; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar"><button class="btn-print" onclick="window.print()">Export / Save as PDF</button></div>
+  <div class="page">
+    <header>
+      <h1>Nguyen Tien Hieu</h1>
+      <div class="subtitle">Mobile Developer (Flutter · iOS SwiftUI / Android Kotlin · AI Workflows)</div>
+      <div class="contact">
+        <span>Cau Giay, Hanoi, Vietnam</span>
+        <span>0379 103 490</span>
+        <a href="mailto:tienhieun5@gmail.com">tienhieun5@gmail.com</a>
+        <a href="https://github.com/hiutin148" target="_blank">github.com/hiutin148</a>
+        <span>hiutin148.github.io</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p class="summary">
+        Mobile Developer with ~3 years of experience building, securing, and shipping production Android &amp; iOS apps for retail, e-commerce, and cross-border commerce (including Hoa Sen Home, ACFC, Guardian, and La Vie). Experienced across Flutter architecture (BLoC, Riverpod, Clean Architecture), native intervention on both Android (Java/Kotlin) and iOS (SwiftUI), CI/CD, and SSL pinning. Also experienced in designing AI agent workflows with Google ADK &amp; Python, and leveraging Claude Code daily to accelerate development and code quality. TOEIC 940; comfortable working directly with international clients in English.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-label">Mobile &amp; Native</div>
+        <div>Flutter, Dart, BLoC, Riverpod, GetX, Dio, GoRouter, Clean Architecture, React Native, Android Native (Java/Kotlin), SwiftUI (iOS)</div>
+        <div class="skill-label">APIs, Data &amp; AI</div>
+        <div>REST API, GraphQL, Google ADK (AI Agents &amp; Prompt Workflows), Python, Firebase (FCM, Analytics, Crashlytics), Supabase, SQLite, Hive</div>
+        <div class="skill-label">Release &amp; Security</div>
+        <div>CI/CD automation, SSL Pinning, Google reCAPTCHA v3, Google Play &amp; App Store deployment</div>
+        <div class="skill-label">AI Tooling &amp; English</div>
+        <div>Claude Code (AI-assisted engineering), Git, Xcode, Android Studio · English (TOEIC 940 L&amp;R; client communication)</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Work Experience</h2>
+      <div class="job">
+        <div class="job-header">
+          <div><span class="job-title">Flutter Developer</span> · <span class="job-company">Domea</span></div>
+          <div class="job-date">06/2026 – Present</div>
+        </div>
+        <ul>
+          <li><strong>Hàng Về (Cross-border E-commerce App, Google Play):</strong> Built an end-to-end payment flow for Taobao/1688 ordering, added official-channel import tracking features, and resolved checkout/stability issues in production.</li>
+          <li><strong>Domea HRM (HR Management App, Google Play):</strong> Delivered new features, analyzed and improved app performance, and maintained release stability across updates.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div><span class="job-title">Mobile Developer</span> · <span class="job-company">Magenest</span></div>
+          <div class="job-date">06/2024 – 05/2026</div>
+        </div>
+        <div class="job-sub">Core Flutter developer delivering and scaling 5+ retail &amp; enterprise apps from requirement analysis to Play Store / App Store release.</div>
+        <ul>
+          <li><strong>Hoa Sen Home (10/2025 – 05/2026):</strong> Owned mobile architecture almost solo (BLoC, GraphQL, REST, Firebase); designed navigation, business flows, and consistent error/state handling from scratch.</li>
+          <li><strong>Security &amp; CI/CD:</strong> Implemented SSL Pinning (Guardian VN) and Google reCAPTCHA v3 (ACFC) to block API abuse and campaign spam; set up automated CI/CD pipelines reducing manual release steps to a few clicks.</li>
+          <li><strong>Performance Optimization:</strong> Resolved recurring lag during high-traffic retail campaigns by profiling widget rebuilds and cleaning up redundant network calls.</li>
+          <li><strong>Multi-App Delivery:</strong> Built order-splitting checkout flows (Guardian VN), merchant order-state workflows (La Vie D2C Merchant), and high-volume fulfillment features (SM Picking App).</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div><span class="job-title">Flutter Developer (Intern → Junior)</span> · <span class="job-company">Newwave Solution</span></div>
+          <div class="job-date">10/2023 – 05/2024</div>
+        </div>
+        <ul>
+          <li>Worked directly with a Japanese outsourcing client in English to clarify requirements, build Flutter modules, and debug API bugs alongside backend and QA teams.</li>
+          <li>Built and maintained features for the internal HR mobile app (My Newwave).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected AI &amp; Personal Projects</h2>
+      <ul>
+        <li><strong>MMVN AI Chatbot (10/2025 – 12/2025):</strong> Built AI chatbot agent workflows and prompt logic for the MMVN website using <strong>Google ADK and Python</strong>, collaborating with backend engineers who handled API endpoint deployment.</li>
+        <li><strong>Mimemo Weather App (Personal Project):</strong> Cross-platform weather forecast &amp; radar map app built with Flutter, GetX, Dio, Firebase, Supabase, and AccuWeather API.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="edu-row">
+        <div><strong>FPT Polytechnic College</strong> — Computer Programming (GPA: <strong>8.8 / 10</strong>)</div>
+        <div class="job-date">2021 – 2023</div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
